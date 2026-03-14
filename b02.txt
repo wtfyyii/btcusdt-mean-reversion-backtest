@@ -1,0 +1,36 @@
+Start                     2020-01-01 00:00...                                                                                                           
+End                       2023-12-31 23:55...
+Duration                   1460 days 23:55:00
+Exposure Time [%]                    49.33407
+Equity Final [$]                1099233.90385
+Equity Peak [$]                 1663865.90559
+Commissions [$]                  605394.73863
+Return [%]                            9.92339
+Buy & Hold Return [%]               486.20288
+Return (Ann.) [%]                     2.36836
+Volatility (Ann.) [%]                23.72846
+CAGR [%]                              2.39188
+Sharpe Ratio                          0.09981
+Sortino Ratio                         0.14546
+Calmar Ratio                          0.06319
+Alpha [%]                           -11.22909
+Beta                                  0.04351
+Max. Drawdown [%]                   -37.48069
+Avg. Drawdown [%]                    -0.73478
+Max. Drawdown Duration     1066 days 10:05:00
+Avg. Drawdown Duration        5 days 04:43:00
+# Trades                                 2386
+Win Rate [%]                         59.05281
+Best Trade [%]                       14.55022
+Worst Trade [%]                     -23.76972
+Avg. Trade [%]                       -0.00137
+Max. Trade Duration           2 days 04:00:00
+Avg. Trade Duration           0 days 07:10:00
+Profit Factor                          1.0274
+Expectancy [%]                        0.01713
+SQN                                   0.16827
+Kelly Criterion                       0.00607
+_strategy                     BollingerADXRSI
+_equity_curve                             ...
+_trades                             Size  ...
+dtype: object
